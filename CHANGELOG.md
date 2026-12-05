@@ -2,6 +2,7 @@
 
 ## December 5, 2026
 
+- Clarified where Free and Pro will be available when downloads open.
 - Replaced the homepage concept with an official capture and published a screenshot-led getting-started guide and FAQ.
 - Clarified that the Stadia controller was tested equally over Bluetooth and USB.
 - Simplified the homepage Windows wording and kept the current x64 preview build detail under Downloads.
