@@ -2,6 +2,7 @@
 
 ## December 5, 2026
 
+- Clarified that Larry tested his Stadia controller equally over Bluetooth and USB.
 - Simplified the homepage Windows wording and kept the current x64 preview build detail under Downloads.
 - Clarified controller testing and added a public GitHub feedback link with prompts for useful reports.
 - Added Larry’s first-person origin story and linked it from the homepage navigation.
