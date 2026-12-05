@@ -75,3 +75,10 @@ h3{font-size:clamp(1.25rem,2vw,1.65rem)}
 @media(max-width:660px){.section-heading,.steps,.cards{grid-template-columns:minmax(0,1fr)}.nav{flex-wrap:wrap;gap:6px;padding-block:11px}.nav nav{width:100%;font-size:.9rem;gap:5px 17px}.mascot{grid-template-columns:minmax(0,1fr);gap:22px}.mascot img{width:min(55vw,200px)}.foot{display:grid;gap:4px}}
 @media(max-width:460px){.archive-grid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.story{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,5vw,76px);padding:clamp(22px,5vw,65px);border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.story h2{font-size:clamp(2.3rem,4vw,3.9rem)}
+.story-title .byline{margin-top:16px}
+.story-copy{display:grid;gap:1em;color:var(--muted);max-width:66ch;font-size:clamp(1rem,1.35vw,1.13rem)}
+.story-copy a{color:var(--accent);text-underline-offset:3px}
+#artwork.section{padding-top:0}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
