@@ -25,6 +25,8 @@ h3{font-size:clamp(1.25rem,2vw,1.65rem)}
 .hero-links{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:28px}
 .button{display:inline-block;background:var(--accent);color:white;border-radius:8px;padding:12px 17px;text-decoration:none;font-weight:750}
 .button:hover{background:#702b17}
+.nav nav .button{padding:8px 13px}
+.nav nav .button:hover{color:white;text-decoration:none}
 .text-link{display:inline-flex;align-items:baseline;gap:7px;font-weight:750;text-decoration:none;color:var(--accent)}
 .hero-art,.archive-card{border:1px solid var(--line);background:var(--card);overflow:hidden;border-radius:18px}
 .hero-art{box-shadow:0 20px 54px #3b271923}
