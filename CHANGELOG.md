@@ -2,6 +2,8 @@
 
 ## December 5, 2026
 
+- Added an optional Ko-fi tip button to the CouchPanel website. Downloads and features do not require a donation.
+
 - Switched to one free CouchPanel download with all features and optional donations, superseding the earlier paid-edition plan. The public installer is not available yet.
 
 - Linked the public release page and added support forms for bugs, controllers, and ideas.
