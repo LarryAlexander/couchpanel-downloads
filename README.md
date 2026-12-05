@@ -1,14 +1,18 @@
 # CouchPanel Downloads & Support
 
-CouchPanel lets you launch installed games, switch apps, adjust volume, and type on a Windows PC with a controller. This is the public home for CouchPanel Free downloads, help, and feedback. The Windows app source and the paid Pro build are not in this repository.
+CouchPanel lets you launch installed games, switch apps, adjust volume, and type on a Windows PC with a controller. This is the public home for CouchPanel downloads, help, and feedback. CouchPanel is free with all features included. The Windows app source is not in this repository.
 
-## Download CouchPanel Free
+## Download CouchPanel
 
-**The public download isn't open yet.** When Free is ready, the Windows package, checksum, and release notes will be posted under [Releases](https://github.com/LarryAlexander/couchpanel-downloads/releases). Use the named CouchPanel download under **Assets**, not GitHub's auto-generated “Source code” ZIP, which only contains this website and support files.
+**The public download isn't open yet.** When CouchPanel is ready, the Windows package, checksum, and release notes will be posted under [Releases](https://github.com/LarryAlexander/couchpanel-downloads/releases). Use the named CouchPanel download under **Assets**, not GitHub's auto-generated “Source code” ZIP, which only contains this website and support files.
 
 - [CouchPanel website](https://larryalexander.github.io/couchpanel-downloads/)
 - [Getting started and FAQ](https://larryalexander.github.io/couchpanel-downloads/guide.html)
 - [Controller compatibility](https://larryalexander.github.io/couchpanel-downloads/#compatibility)
+
+## Support development
+
+If you’d like to support development, I’d appreciate a donation. There isn’t a donation link yet, and donations won’t be required to use any feature. Feedback and bug reports are welcome, too.
 
 ## Report a problem or suggest an improvement
 
