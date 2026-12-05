@@ -1,0 +1,8 @@
+# CouchPanel website changes
+
+## December 5, 2026
+
+- Rebuilt the light homepage around the Windows app and its couch workflow, with more space on desktop and a stacked layout on phones.
+- Added Free and planned $5 USD one-time Pro comparisons with concrete usage examples and clear download status.
+- Replaced the crowded homepage gallery with one eyes-open mascot portrait and moved the concept gallery to its own page.
+- No Windows binaries, checkout, or controller-support changes were included.
