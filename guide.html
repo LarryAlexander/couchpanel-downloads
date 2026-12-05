@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Learn to set up CouchPanel, launch games, use Apple Music and quick controls, browse deals, and troubleshoot a controller on Windows.">
+  <title>CouchPanel | Guide &amp; FAQ</title>
+  <link rel="icon" type="image/png" href="assets/couchpanel-app-icon.png">
+  <link rel="stylesheet" href="style.css?v=guide-1">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="./"><img src="assets/couchpanel-app-icon.png" width="42" height="42" alt=""> CouchPanel</a>
+  <nav aria-label="Main"><a href="./">Overview</a><a href="#quick-start">Quick start</a><a href="#faq">FAQ</a><a href="./#downloads">Free vs. Pro</a></nav>
+</header>
+<main>
+  <section class="wrap section guide-intro" aria-labelledby="guide-title">
+    <p class="tag">COUCHPANEL GUIDE</p>
+    <h1 id="guide-title">Get set up on the couch.</h1>
+    <p class="intro">Connect a controller, launch an installed game, and adjust things like volume or music without going back to your desk.</p>
+    <nav class="guide-jump" aria-label="On this page">
+      <a href="#quick-start">First session</a><a href="#apps">Apps &amp; audio</a><a href="#store">Steam deals</a><a href="#faq">What’s supported?</a>
+    </nav>
+    <p class="guide-note"><strong>Release preview:</strong> These screenshots show the Windows app in use, including some Pro features. The public installer isn’t available yet. <a href="./#downloads">Check release status</a>.</p>
+  </section>
+  <section class="band section" id="quick-start" aria-labelledby="start-title">
+    <div class="wrap">
+      <p class="tag">QUICK START</p>
+      <h2 id="start-title">Your first session</h2>
+      <ol class="guide-steps">
+        <li id="controller"><h3>Connect to your Windows PC</h3><p>Plug in a controller over USB or pair it in Windows Bluetooth settings. Open CouchPanel on the Windows PC running the game, not on your TV or Moonlight device. In CouchPanel, open <strong>Controller</strong> and then <strong>Controller Lab</strong>. Press a button or move a stick to check that input is coming through.</p></li>
+        <li><h3>Start a game from Home or Library</h3><p>On <strong>Home</strong>, pick a recently played game and choose <strong>Play</strong>. To find another installed game, go to <strong>Library</strong>, select <strong>Installed</strong>, then choose the game you want to launch. Steam account library sync is a Pro feature; you don’t need it to launch an installed game.</p></li>
+        <li><h3>Try it from the room where you play</h3><p>If you’re streaming, connect from Moonlight to your Sunshine host as usual. While connected, open CouchPanel on the host and repeat the input check before starting a game.</p></li>
+      </ol>
+      <div class="guide-shots">
+        <figure class="hero-art"><a href="assets/screenshots/controller.webp" aria-label="Open full-size Controller screenshot"><img src="assets/screenshots/controller.webp" width="2048" height="857" alt="The Controller tab shows a Stadia controller connected over Bluetooth and a Controller Lab option" loading="lazy" decoding="async"></a><figcaption><span>Controller</span><span>Check the connection and open Controller Lab.</span></figcaption></figure>
+        <figure class="hero-art"><a href="assets/screenshots/library.webp" aria-label="Open full-size Library screenshot"><img src="assets/screenshots/library.webp" width="2048" height="857" alt="CouchPanel Library with game covers and Installed, Ready to install, and Favorites filters" loading="lazy" decoding="async"></a><figcaption><span>Library</span><span>Steam library sync shown, a Pro feature.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section guide-feature" id="apps" aria-labelledby="apps-title">
+    <div><p class="tag">APPS &amp; AUDIO</p><h2 id="apps-title">Stay on the controller.</h2>
+      <p>Open <strong>Apps</strong> and choose <strong>Apple Music</strong> to open it from CouchPanel and use playback controls. Use <strong>Quick Controls</strong> to adjust volume. Use <strong>Switch Apps</strong> to go back to a running game or another window. For text entry, use the on-screen gamepad keyboard.</p>
+      <p><strong>Spotify isn’t integrated yet.</strong> It’s planned for a future update, with no release date announced.</p>
+    </div>
+    <figure class="hero-art"><a href="assets/screenshots/apps.webp" aria-label="Open full-size Apps screenshot"><img src="assets/screenshots/apps.webp" width="2048" height="857" alt="Apps tab with shortcuts for Discord, Apple Music, Xbox, Steam, and Quick Controls" loading="lazy" decoding="async"></a><figcaption><span>Apps</span><span>Apple Music and Quick Controls.</span></figcaption></figure>
+  </section>
+  <section class="band section" id="store" aria-labelledby="store-title">
+    <div class="wrap guide-feature">
+      <div><p class="tag">STEAM DEALS &amp; KEYS</p><h2 id="store-title">Compare before you buy.</h2>
+        <p>Open <strong>Store</strong> to browse Steam specials or search for a title. Use <strong>Open on Steam</strong> to see the listing, or the key-comparison link when it’s available. CouchPanel links out; you buy from the seller, not inside the app.</p>
+        <p><strong>Free:</strong> Browse the catalog and use Deal settings. <strong>Pro:</strong> Save titles to the Watchlist.</p>
+      </div>
+      <figure class="hero-art"><a href="assets/screenshots/store.webp" aria-label="Open full-size Steam specials screenshot"><img src="assets/screenshots/store.webp" width="2048" height="857" alt="Steam specials with a selected game and buttons to open on Steam or compare keys" loading="lazy" decoding="async"></a><figcaption><span>Store</span><span>Past prices shown for illustration, not live offers.</span></figcaption></figure>
+    </div>
+  </section>
+  <section class="wrap section" id="faq" aria-labelledby="faq-title">
+    <p class="tag">FREQUENTLY ASKED QUESTIONS</p><h2 id="faq-title">What’s supported?</h2>
+    <div class="faq-list">
+      <details><summary>Which controllers can I use?</summary><p>Larry tested the Stadia controller over USB and Bluetooth. Xbox, PlayStation, and other controllers haven’t been tested as thoroughly. Stadia Wi-Fi play isn’t supported. If your controller doesn’t show up, reconnect or re-pair it in Windows, then check <strong>Controller → Controller Lab</strong>. You can <a href="./#compatibility">share your controller model and connection type</a> if it still isn’t working.</p></details>
+      <details><summary>Can I use Spotify or Apple Music?</summary><p>Apple Music playback controls are built in. Spotify integration isn’t available yet. Larry built Apple Music first because it’s what he uses and plans to add Spotify in a future update.</p></details>
+      <details><summary>Does CouchPanel replace Sunshine, Moonlight, or Steam?</summary><p>No. CouchPanel runs on your Windows PC and provides controller-first controls. Sunshine and Moonlight still handle streaming. Steam still handles its own game account, installs, and purchases.</p></details>
+      <details><summary>Can I buy a game key directly inside CouchPanel?</summary><p>No. The Store helps you find Steam deals and compare key offers. The purchase happens on the seller’s site. Check the seller, activation platform, and region before buying.</p></details>
+      <details><summary>What’s free, and what’s in Pro?</summary><p>Free covers controller setup and testing, installed game launching, app switching, pointer and on-screen keyboard, volume, and Store browsing. Planned <strong>$5 USD one-time Pro</strong> adds Steam account library sync, the deal Watchlist, and capture controls. <a href="./#downloads">Compare both editions</a>.</p></details>
+      <details><summary>Can I download it now?</summary><p>Not yet. The current Windows preview builds are still in testing. <a href="./#downloads">See the latest download status</a>.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot"><span>CouchPanel · Created by Larry Alexander</span><span>Independent project. Game art and app logos belong to their respective owners.</span></footer>
+</body>
+</html>
