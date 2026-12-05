@@ -2,9 +2,11 @@
 
 ## December 5, 2026
 
+- Opened the [first public Windows preview](https://github.com/LarryAlexander/couchpanel-downloads/releases/tag/v1.0.0-rc.33) with one unsigned setup file and its SHA-256 checksum. Added download and setup instructions.
+
 - Added an optional Ko-fi tip button to the CouchPanel website header (labeled “Support” with a coffee icon) and support section. Downloads and features do not require a donation.
 
-- Switched to one free CouchPanel download with all features and optional donations, superseding the earlier paid-edition plan. The public installer is not available yet.
+- Switched to one free CouchPanel download with all features and optional donations, superseding the earlier paid-edition plan.
 
 - Linked the public release page and added support forms for bugs, controllers, and ideas.
 - Replaced the homepage concept with an official capture and published a screenshot-led getting-started guide and FAQ.
