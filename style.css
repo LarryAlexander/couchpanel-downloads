@@ -82,3 +82,7 @@ h3{font-size:clamp(1.25rem,2vw,1.65rem)}
 .story-copy a{color:var(--accent);text-underline-offset:3px}
 #artwork.section{padding-top:0}
 @media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
+.controller-feedback{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;margin-top:24px;padding:clamp(19px,3vw,34px);border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.controller-feedback h3+p{margin-top:8px;max-width:59ch}
+.feedback-action{display:grid;justify-items:start;gap:5px}
+.feedback-action small{color:var(--muted);font-size:.82rem}
