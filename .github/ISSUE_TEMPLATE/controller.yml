@@ -1,0 +1,39 @@
+name: Controller feedback
+description: Share what works or what doesn't with your controller.
+title: "[Controller]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Leave out account details, license keys, and anything else private."
+  - type: input
+    id: controller
+    attributes:
+      label: Controller model
+      placeholder: "Example: Google Stadia Controller"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options:
+        - USB
+        - Bluetooth
+        - Wireless adapter
+        - Other or not sure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows and CouchPanel versions
+      placeholder: "Include the CouchPanel version, along with whether you're streaming."
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: What worked or didn't?
+      description: "If something didn't work, tell me what you expected and what happened. If Controller Lab showed input, mention that too."
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+name: Bug report
+description: Report an app or website problem other than controller compatibility.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Redact screenshots and logs, and use the private reporting link for security concerns."
+  - type: input
+    id: version
+    attributes:
+      label: Version or website page
+      placeholder: "App version and Windows version, or the website URL"
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: "Describe what you did, what you expected, and what actually happened."
+    validations:
+      required: true

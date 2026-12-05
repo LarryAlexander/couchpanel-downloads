@@ -1,0 +1,14 @@
+name: Feature suggestion
+description: Suggest something that would make CouchPanel more useful.
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This suggestion is public. Please leave out personal information."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: "Tell me what you're trying to do and what's getting in the way today."
+    validations:
+      required: true
