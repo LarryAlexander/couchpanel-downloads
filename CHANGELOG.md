@@ -1,5 +1,12 @@
 # CouchPanel website changes
 
+## December 19, 2026 · 1.0.0-rc.34
+
+- Added opt-in Xbox Compatibility Mode with a per-game choice to use it once or remember it.
+- Added a game-specific Close command and a separate Quit CouchPanel action to the Power menu. Closing a game requests a normal quit, not a force-close.
+- Updated the Windows preview download, release notes, checksum, and controller troubleshooting guide.
+
+
 ## December 5, 2026
 
 - Opened the [first public Windows preview](https://github.com/LarryAlexander/couchpanel-downloads/releases/tag/v1.0.0-rc.33) with one unsigned setup file and its SHA-256 checksum. Added download and setup instructions.
