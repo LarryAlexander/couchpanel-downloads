@@ -1,5 +1,11 @@
 # CouchPanel website changes
 
+## December 20, 2026 · 1.0.0-rc.35
+
+- Added a connection notice after Windows verifies Xbox-compatible controller output.
+- Added session and remembered options in Settings for a recognized game that is already open.
+- Updated the Windows download, checksum, and controller troubleshooting guide.
+
 ## December 19, 2026 · 1.0.0-rc.34
 
 - Added opt-in Xbox Compatibility Mode with a per-game choice to use it once or remember it.
