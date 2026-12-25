@@ -1,5 +1,11 @@
 # CouchPanel website changes
 
+## December 25, 2026 · 1.0.0-rc.36
+
+- Fixed DPI-related text clipping and overlap across the custom-drawn UI, expanded guide/menu cards and wrapped long explanations.
+- Kept onboarding headings and preview artwork within their layout; moved the clock away from the hub brand.
+- Updated the [Windows preview download and checksum](https://github.com/LarryAlexander/couchpanel-downloads/releases/tag/v1.0.0-rc.36). Offscreen resolution/DPI checks passed; physical TV and clean-install coverage remains limited.
+
 ## December 20, 2026 · 1.0.0-rc.35
 
 - Added a connection notice after Windows verifies Xbox-compatible controller output.

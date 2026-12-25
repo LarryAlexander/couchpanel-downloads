@@ -4,7 +4,7 @@ CouchPanel lets you launch installed games, switch apps, adjust volume, and type
 
 ## Download CouchPanel
 
-**[Download CouchPanel.exe](https://github.com/LarryAlexander/couchpanel-downloads/releases/download/v1.0.0-rc.35/CouchPanel.exe)** or see the [release notes and SHA-256 checksum](https://github.com/LarryAlexander/couchpanel-downloads/releases/tag/v1.0.0-rc.35). This is a free, unsigned Windows x64 preview. Get the named installer under **Assets**, not GitHub’s auto-generated “Source code” ZIP, which contains the website and support files.
+**[Download CouchPanel.exe](https://github.com/LarryAlexander/couchpanel-downloads/releases/download/v1.0.0-rc.36/CouchPanel.exe)** or see the [release notes and SHA-256 checksum](https://github.com/LarryAlexander/couchpanel-downloads/releases/tag/v1.0.0-rc.36). This is a free, unsigned Windows x64 preview. Get the named installer under **Assets**, not GitHub’s auto-generated “Source code” ZIP, which contains the website and support files.
 
 - [CouchPanel website](https://larryalexander.github.io/couchpanel-downloads/)
 - [Getting started and FAQ](https://larryalexander.github.io/couchpanel-downloads/guide.html)
